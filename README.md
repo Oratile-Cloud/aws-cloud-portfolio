@@ -1,4 +1,4 @@
-# ☁️ Oratile Boikanyo — AWS Cloud Portfolio
+# Oratile Boikanyo — AWS Cloud Portfolio
 
 ## About Me
 
